@@ -78,16 +78,15 @@ By reading and rebuilding this project you will practice:
 
 ```text
 Project1/
+├── .gitignore  #Files Git should ignore
 ├─README.md   #Project Documentation
 ├── savings_planner.py   # Main application
-├── .gitignore           # Files Git should ignore
-└── LICENSE              
+          
 ```
 
 - Start with `savings_planner.py` to read the application.
 - Read this README for context, setup instructions and explanations.
 - Use `.gitignore` to keep generated and private files out of version control.
-- See `LICENSE` for usage permissions.
 
 ---
 
@@ -238,6 +237,4 @@ After completing this project answer these questions in your own words:
 
 ---
 
-## License
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
