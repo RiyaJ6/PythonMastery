@@ -8,7 +8,8 @@ This repository is **Lesson 01** of a structured Python mastery journey. It is d
 
 ## Output
 
-![Savings Goal Planner terminal output showing a $10,000 savings goal](assets/screenshot.png)
+<img width="790" height="948" alt="Screenshot 2026-12-13 211657" src="https://github.com/user-attachments/assets/3b984b9f-0f2c-4461-a45a-9382b45b5021" />
+
 
 ---
 
@@ -77,17 +78,14 @@ By reading and rebuilding this project you will practice:
 
 ```text
 Project1/
-├── assets/
-│   └── screenshot.png   # Screenshot of the working application
+├─README.md   #Project Documentation
 ├── savings_planner.py   # Main application
-├── README.md            # Project documentation
 ├── .gitignore           # Files Git should ignore
-└── LICENSE              # Open-source license
+└── LICENSE              
 ```
 
 - Start with `savings_planner.py` to read the application.
-- Open `assets/screenshot.png` to see the expected output.
-- Read this README for context, setup instructions,and explanations.
+- Read this README for context, setup instructions and explanations.
 - Use `.gitignore` to keep generated and private files out of version control.
 - See `LICENSE` for usage permissions.
 
@@ -109,7 +107,7 @@ No third party packages are required.
 
 ```bash
 git clone [https://github.com/RiyaJ6/Project1.git](https://github.com/RiyaJ6/Project1.git)
-cd P1
+cd Project1
 ```
 
 ### 2. Run the program
