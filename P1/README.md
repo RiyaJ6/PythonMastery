@@ -76,7 +76,7 @@ By reading and rebuilding this project you will practice:
 ## Repository Navigation
 
 ```text
-python-savings-planner/
+Project1/
 ├── assets/
 │   └── screenshot.png   # Screenshot of the working application
 ├── savings_planner.py   # Main application
@@ -108,7 +108,7 @@ No third party packages are required.
 ### 1. Clone the repository
 
 ```bash
-git clone [https://github.com/RiyaJ6/Project1.git](https://github.com/RiyaJ6/P1.git)
+git clone [https://github.com/RiyaJ6/Project1.git](https://github.com/RiyaJ6/Project1.git)
 cd P1
 ```
 
